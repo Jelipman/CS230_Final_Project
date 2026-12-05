@@ -9,7 +9,7 @@ Description of contents:
 | `h2_ignition_delay.py` | Hydrogen ignition-delay NNs A and C, test errors, attribution agreement, explosion-limit agreement |
 | `ch4_relaxation.py` | Methane one-step NN including relaxation output and the Sobolev-type loss |
 | `ch4_finetune.py` | Fine-tuning methane NNs to a sampled variant of FFCM-2 |
-| `data/` | All hydrogen data of the report, and a subset of the methane data |
+| `data/` | All hydrogen data of the report and a subset of the methane data |
 | `weights/` | The trained networks of the report |
 
 ## Setup
