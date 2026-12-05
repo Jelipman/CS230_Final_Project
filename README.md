@@ -65,4 +65,4 @@ posterior sample #4. Each file holds `W1`, `b1`, `W2`, ..., the standardization 
 
 ## Not included
 
-The full methane data (1.33 million states, over 1 GB) exceed GitHub's file size limit. Data generation with Cantera and the OpenFOAM coupling depend on the larger research code base and are available on request.
+The full methane data (1.33 million states, over 1 GB) exceed GitHub's file size limit. The Cantera data generation and the OpenFOAM coupling are part of an unpublished research codebase and are available on request.
