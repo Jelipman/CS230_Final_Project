@@ -48,7 +48,7 @@ of H2, O2, H2O, H, O, OH, HO2 and H2O2. The labels are log10 of the time to igni
 | `map0_*`, `map1_*` | Attribution data along the two held-out ignition trajectories. `X0` is the states, `Xp` is the same states with each of 8 species multiplied by 1.25, and `S` is the exact sensitivities |
 | `grid_*` | Data on 5 radicals used to create the explosion-limit map in a grid of 31 initial temperatures and 21 pressures |
 
-`data/ch4_states.npz` has 20,000 of the methane training states, sampled at random for the 37-species skeletal FFCM-2 at 1 atm.
+`data/ch4_states.npz` has 20,000 of the 1.33 million methane training states, sampled at random. Labels come from the 37-species skeletal FFCM-2.
 
 | Arrays | Content |
 |---|---|
