@@ -83,20 +83,13 @@ def sensitivity(parameters, constants, X0, Xp):
     return (pert - base[:, None]) / LOG_FACTOR
 
 
-def peroxide_share(S):
-    a = np.abs(S)
-    return (a[..., 3] + a[..., 4]) / a.sum(axis=-1)
-
-
 def evaluate(name, parameters, constants):
     err_traj = median_error(parameters, constants, DATA["X_test_traj"], DATA["y_test_traj"])
     err_pert = median_error(parameters, constants, DATA["X_test_pert"], DATA["y_test_pert"])
     r = [np.corrcoef(sensitivity(parameters, constants, DATA[f"map{c}_X0"], DATA[f"map{c}_Xp"]).T.ravel(),
                      DATA[f"map{c}_S"].ravel())[0, 1] for c in (0, 1)]
-    S_grid = sensitivity(parameters, constants, DATA["grid_X0"], DATA["grid_Xp"])
-    agree = 100 * np.mean((peroxide_share(S_grid) > 0.5) == (peroxide_share(DATA["grid_S"]) > 0.5))
     print(f"network {name}: test error {err_traj:.1f}% on trajectory states and {err_pert:.1f}% on perturbed "
-          f"states, attribution agreement r = {np.mean(r):.2f}, explosion-limit agreement {agree:.0f}%")
+          f"states, attribution agreement r = {np.mean(r):.2f}")
 
 
 def main():
